@@ -1,0 +1,19 @@
+# MAVI 2.0 - Python 3.10 or newer, Windows 10/11
+PySide6>=6.6
+requests>=2.31
+numpy>=1.26
+sounddevice>=0.4.6
+pyttsx3>=2.90
+SpeechRecognition>=3.10
+pillow>=10.1
+pytesseract>=0.3.10
+mss>=9.0
+pyautogui>=0.9.54
+pyperclip>=1.8
+playwright>=1.44
+pycaw>=20230407; sys_platform == "win32"
+comtypes>=1.2; sys_platform == "win32"
+screen-brightness-control>=0.20; sys_platform == "win32"
+# optional - MAVI's natural, human-sounding woman's voice (online). Without them she uses a female Windows voice.
+edge-tts>=6.1
+miniaudio>=1.59

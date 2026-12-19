@@ -1,0 +1,7 @@
+# Optional extras
+keyring>=24          # remember the OpenRouter key in Windows Credential Manager (Settings > AI)
+faster-whisper>=1.0  # offline speech recognition (Settings > General > Speech recognition = whisper); slow on an i3-4150, use the "tiny" model
+
+# Optional webcam hand gesture control (CPU inference)
+opencv-python>=4.8
+mediapipe>=0.10.14
